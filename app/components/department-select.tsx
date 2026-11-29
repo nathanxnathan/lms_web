@@ -12,17 +12,17 @@ export function DepartmentSelect({
   isLoading,
 }: DepartmentSelectProps) {
   return (
-    <label className="block text-sm font-medium text-slate-700">
+    <label className="block text-sm font-medium text-[#425349]">
       Department
       <select
-        className="mt-2 h-12 w-full rounded-xl border border-slate-200 bg-white px-4 text-sm text-slate-900 outline-none transition focus:border-indigo-400 focus:ring-4 focus:ring-indigo-100"
+        className="mt-2 h-12 w-full rounded-xl border border-[#dfe5dc] bg-white px-4 text-sm text-[#20372d] outline-none transition focus:border-[#658269] focus:ring-4 focus:ring-[#e6ecdc]"
         value={value}
         onChange={(event) => onChange(event.target.value)}
         disabled={isLoading}
         required
       >
         <option value="">
-          {isLoading ? "Loading departments…" : "Select a department"}
+          {isLoading ? "Loading departments…" : "Choose a department"}
         </option>
         {departments.map((department) => (
           <option key={department.id} value={department.id}>

@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "EnrollLab | Enrollment API",
-  description: "Test enrollment API requests using departments and courses.",
+  title: "Willow Creek School | Learn, Grow, Belong",
+  description:
+    "Discover Willow Creek School, a welcoming place to learn, explore, and grow together.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

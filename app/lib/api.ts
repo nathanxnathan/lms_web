@@ -14,13 +14,7 @@ export async function apiRequest<T = unknown>(
   init?: RequestInit,
 ): Promise<ApiResult<T>> {
   try {
-    const isInternalProxy =
-      path === "/api/departments" ||
-      path === "/api/courses" ||
-      path === "/api/enrollments/";
-    const url = isInternalProxy ? path : `${apiBaseUrl}${path}`;
-
-    const response = await fetch(url, {
+    const response = await fetch(`${apiBaseUrl}${path}`, {
       ...init,
       headers: {
         "Content-Type": "application/json",

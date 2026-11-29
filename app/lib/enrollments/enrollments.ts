@@ -11,7 +11,7 @@ export type EnrollmentPayload = {
 export async function createEnrollment(
   payload: EnrollmentPayload,
 ): Promise<ApiResult> {
-  return apiRequest("/api/enrollments/", {
+  return apiRequest("/api/enrollments", {
     method: "POST",
     body: JSON.stringify(payload),
   });
